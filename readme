@@ -1,0 +1,31 @@
+1) creating virtual environment
+-----------------------------
+python3 -m venv venv 
+
+2) install libraries 
+-----------------------
+pip3 install fastapi uvicorn sqlalchemy pymysql python-dotenv
+------------------------------------------------------------
+
+3) why we do softdelete? and how you assign the role?
+---------------------------------------------------------
+
+4)origin hold all the frontend url 
+-----------------------------------
+
+5) how we can reduce the time during production (backend)
+----------------------------------------------------------
+
+
+6)what is depedency injection 
+-------------------------------
+
+7)install library for jwt
+---------------------------
+
+8)CSR in frontend
+-----------------------------
+
+9)npm install react-router-dom foe navigatiom
+_________________________________
+10)https vs ssl usecase
